@@ -2,8 +2,7 @@
 
 A web app to log, categorize, and track daily spending.
 
-**Live demo:** https://YOUR-RENDER-LINK.onrender.com
-
+**Live demo:** https://expense-tracker-8wbq.onrender.com
 ## Features
 - Add expenses with amount, category, date, and note
 - View all expenses in a table and delete entries
