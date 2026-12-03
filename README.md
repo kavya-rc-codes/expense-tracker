@@ -17,7 +17,7 @@ Python, Flask, SQLite, HTML, Bootstrap, Chart.js
 1. Clone the repo
 2. `pip install -r requirements.txt`
 3. `python app.py`
-4. Open:  https://expense-tracker-8wbq.onrender.com/
+4. Open:  https://expense-tracker-8wbq.onrender.com
 
 ## What I Learned
 - Building routes and handling forms in Flask
